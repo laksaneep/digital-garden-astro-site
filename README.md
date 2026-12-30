@@ -2,7 +2,7 @@
 
 > My garden — where I plant the little things I learn, one day at a time.
 
-🔗 **Come wander around at [what-i-have-learned.pages.dev](https://what-i-have-learned.pages.dev)**
+🔗 **Come wander around at [laksaneep-gardens.pages.dev](https://laksaneep-gardens.pages.dev)**
 
 ---
 
@@ -42,4 +42,4 @@ whatever you're curious about.
 > The garden keeps growing every day — show up early and you might catch
 > a seedling that was only planted this morning. 🌿
 
-🔗 **[what-i-have-learned.pages.dev](https://what-i-have-learned.pages.dev)**
+🔗 **[laksaneep-gardens.pages.dev](https://laksaneep-gardens.pages.dev)**
