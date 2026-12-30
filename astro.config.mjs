@@ -7,7 +7,7 @@ import { remarkCallouts } from "./src/lib/callouts.mjs";
 import { remarkEmbeds } from "./src/lib/embeds.mjs";
 
 export default defineConfig({
-  site: "https://what-i-have-learned.pages.dev",
+  site: "https://laksaneep-gardens.pages.dev",
   vite: {
     plugins: [tailwindcss()],
     build: {
